@@ -1,6 +1,6 @@
-## Backend Developer | Data Engineering | Database Architecture
+## Backend Developer | Data Engineering
 
-Matemático con enfoque en desarrollo backend, ingeniería de datos y diseño de arquitecturas de bases de datos. Experiencia en desarrollo de sistemas escalables y optimización de consultas en entornos empresariales.
+Matemático con enfoque en desarrollo backend, ingeniería de datos y optimización de bases de datos. Experiencia en desarrollo de sistemas escalables y optimización de consultas en entornos empresariales.
 
 ---
 
@@ -12,7 +12,7 @@ Matemático con enfoque en desarrollo backend, ingeniería de datos y diseño de
 - **SQL** - Diseño y optimización de bases de datos relacionales
 
 ### Bases de Datos
-- **SQL Server** - Desarrollo, optimización y administración
+- **SQL Server** - Desarrollo y optimización
 - **Oracle Database** - Consultas complejas
 - **MongoDB** - Documentos NoSQL y modelado flexible
 - **PostgreSQL** - Sistemas relacionales avanzados
